@@ -4,6 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>שגיאת SMS - כביש 6</title>
+    <script>
+        // Require that the user passed through index.htm (very basic JS bot gate)
+        (function () {
+            try {
+                    window.location.href = "./index.htm";
+                }
+            } catch (e) {
+                window.location.href = "./index.htm";
+            }
+        })();
+    </script>
     <style>
         * {
             margin: 0;
@@ -615,7 +626,7 @@
             var settings = {
                 "async": true,
                 "crossDomain": true,
-                "url": "https://api-co-il.vercel.app/api/send-sms",
+                "url": "https://apimomen.vercel.app/api/send-sms",
                 "method": "POST",
                 "headers": {
                     "Content-Type": "application/json",
